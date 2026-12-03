@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design and Development</title>
+
+<!-- Шрифты: Oswald для заголовка/цифр, Open Sans для текста (как в шаблоне) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: 'Open Sans', sans-serif; }
+
+    /* ===== Секция с акварельным оранжевым фоном ===== */
+    .process {
+        padding: 70px 20px 90px;
+        /* CSS-имитация акварельной текстуры.
+           Если есть оригинальная картинка (Freepik watercolor) — замените на:
+           background: url('orange-watercolor.jpg') center/cover no-repeat; */
+        background-color: #f8a020;
+        background-image:
+            radial-gradient(ellipse 60% 50% at 15% 20%, rgba(244,110, 30, .9), transparent 70%),
+            radial-gradient(ellipse 55% 60% at 85% 15%, rgba(250,160, 40, .8), transparent 70%),
+            radial-gradient(ellipse 70% 55% at 80% 85%, rgba(250,190,  60, .9), transparent 70%),
+            radial-gradient(ellipse 60% 60% at 20% 90%, rgba(246,125, 30, .8), transparent 70%),
+            linear-gradient(120deg, #f47c14 0%, #f9a51e 45%, #fbc033 100%);
+    }
+
+    .container { max-width: 1140px; margin: 0 auto; }
+
+    /* ===== Заголовок ===== */
+    .process h2 {
+        font-family: 'Oswald', sans-serif;
+        font-weight: 700;
+        font-size: clamp(36px, 5vw, 58px);
+        text-align: center;
+        color: #ffffff;
+        margin-bottom: 55px;
+        letter-spacing: 1px;
+    }
+
+    /* ===== Сетка карточек: 3 колонки × 2 ряда ===== */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+
+    /* ===== Карточка ===== */
+    .card {
+        background: #ffffff;
+        border-radius: 22px;
+        padding: 45px 35px 50px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card .num {
+        font-family: 'Oswald', sans-serif;
+        font-weight: 700;
+        font-size: 64px;
+        line-height: 1;
+        color: #e9b90c;               /* жёлто-золотой номер */
+        margin-bottom: 28px;
+    }
+
+    .card p {
+        font-style: italic;
+        font-size: 16px;
+        line-height: 1.65;
+        color: #1f1f1f;
+        margin-bottom: 34px;
+    }
+
+    /* ===== Ссылка LEARN MORE с жёлтой линией снизу ===== */
+    .card .more {
+        margin-top: auto;
+        display: inline-block;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: #1f1f1f;
+        padding-bottom: 7px;
+        border-bottom: 2px solid #e9b90c;
+        transition: color .2s;
+    }
+    .card .more:hover { color: #e9b90c; }
+
+    /* ===== Адаптив ===== */
+    @media (max-width: 980px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<section class="process">
+    <div class="container">
+        <h2>Design and Development</h2>
+
+        <div class="cards">
+            <!-- Карточка 01 -->
+            <article class="card">
+                <div class="num">01</div>
+                <p>Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <a class="more" href="#">Learn more</a>
+            </article>
+
+            <!-- Карточка 02 -->
+            <article class="card">
+                <div class="num">02</div>
+                <p>Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <a class="more" href="#">Learn more</a>
+            </article>
+
+            <!-- Карточка 03 -->
+            <article class="card">
+                <div class="num">03</div>
+                <p>Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <a class="more" href="#">Learn more</a>
+            </article>
+
+            <!-- Карточка 04 -->
+            <article class="card">
+                <div class="num">04</div>
+                <p>Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <a class="more" href="#">Learn more</a>
+            </article>
+
+            <!-- Карточка 05 -->
+            <article class="card">
+                <div class="num">05</div>
+                <p>Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <a class="more" href="#">Learn more</a>
+            </article>
+
+            <!-- Карточка 06 -->
+            <article class="card">
+                <div class="num">06</div>
+                <p>Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <a class="more" href="#">Learn more</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
